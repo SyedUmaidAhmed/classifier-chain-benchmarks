@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+liac-arff
+scikit-multilearn
+scikit-posthocs
+tqdm
