@@ -82,8 +82,8 @@ under `data/mulan/<dataset>/` (macOS users: `unar` from Homebrew handles
 ## Reproducing
 
 ```bash
-git clone <repo URL>
-cd classifier-chains-benchmark
+git clone https://github.com/SyedUmaidAhmed/classifier-chain-benchmarks.git
+cd classifier-chain-benchmarks
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
